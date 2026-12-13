@@ -1,0 +1,15 @@
+.netlify
+node_modules
+.env
+.venv
+__pycache__
+ai/data/
+frontend/dist/
+*.pyc
+.pytest_cache
+.env.*
+!.env.example
+.ruff_cache/
+*.log
+*.sqlite*
+.DS_Store

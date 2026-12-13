@@ -1,0 +1,5 @@
+[build]
+  command = "npm --prefix frontend ci && npm --prefix frontend run build"
+  publish = "frontend/dist"
+[build.environment]
+  NODE_VERSION = "24"
